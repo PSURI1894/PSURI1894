@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1080 280" width="1080" height="280">
+  <title>Parth Suri — I build data pipelines.</title>
+  <defs>
+    <linearGradient id="night" x2="1" y2=".3">
+      <stop stop-color="#070e1d"/><stop offset="1" stop-color="#132d47"/>
+    </linearGradient>
+    <linearGradient id="signal">
+      <stop stop-color="#60a5fa" stop-opacity="0"/><stop offset=".35" stop-color="#818cf8"/>
+      <stop offset=".7" stop-color="#22d3ee"/><stop offset="1" stop-color="#6ee7b7"/>
+    </linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1" fill="#95c9ff" opacity=".23"/>
+    </pattern>
+    <path id="wave" d="M390 210 C540 210 540 54 645 114 S765 250 870 95 S1010 103 1120 74" fill="none" stroke="url(#signal)"/>
+    <g id="band">
+      <use xlink:href="#wave"/><use xlink:href="#wave" transform="translate(4 5)"/>
+      <use xlink:href="#wave" transform="translate(8 10)"/><use xlink:href="#wave" transform="translate(12 15)"/>
+    </g>
+    <clipPath id="reveal"><rect class="type" width="308" height="40"/></clipPath>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .type { animation: type 2.2s steps(23) both }
+      .cursor { animation: blink .9s step-end 5 }
+      .trace { animation: flow 7s linear infinite }
+      .mesh { animation: drift 6s ease-in-out infinite alternate }
+    }
+    @keyframes type { from { width: 0 } to { width: 308px } }
+    @keyframes blink { 50% { opacity: 0 } }
+    @keyframes flow { to { stroke-dashoffset: -900 } }
+    @keyframes drift { to { transform: translate(-18px, 10px) } }
+  </style>
+  <rect width="1080" height="280" rx="18" fill="url(#night)"/>
+  <rect x="430" width="650" height="280" fill="url(#dots)"/>
+  <g class="mesh">
+    <use xlink:href="#band" opacity=".9"/><use xlink:href="#band" x="16" y="20" opacity=".7"/>
+    <use xlink:href="#band" x="32" y="40" opacity=".5"/><use xlink:href="#band" x="48" y="60" opacity=".35"/>
+    <use xlink:href="#band" x="64" y="80" opacity=".2"/>
+    <use class="trace" xlink:href="#wave" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 148"/>
+  </g>
+  <text x="56" y="72" font-family="monospace" font-size="16" letter-spacing="4" fill="#5eead4">DATA / ENGINEERING</text>
+  <text x="52" y="158" font-family="Arial, sans-serif" font-size="78" font-weight="700" letter-spacing="-3" fill="#f0f6ff">Parth Suri</text>
+  <g transform="translate(57 184)" font-family="monospace" font-size="22">
+    <text y="26" fill="#5eead4">&gt;</text>
+    <g transform="translate(26 0)" clip-path="url(#reveal)">
+      <text y="26" textLength="292" lengthAdjust="spacingAndGlyphs" fill="#c9def7">I build data pipelines.</text>
+      <rect class="cursor" x="297" y="6" width="9" height="23" fill="#5eead4"/>
+    </g>
+  </g>
+</svg>

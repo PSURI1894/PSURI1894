@@ -1,10 +1,12 @@
 import { execFileSync } from 'node:child_process';
 import { readFileSync, writeFileSync } from 'node:fs';
+import { renderCalendar } from './calendar.mjs';
 
 const login = process.env.GITHUB_REPOSITORY_OWNER;
 const query = `query($login: String!) {
   user(login: $login) {
     contributionsCollection {
+      contributionCalendar { weeks { contributionDays { contributionCount } } }
       totalCommitContributions
       totalPullRequestReviewContributions
       totalIssueContributions
@@ -21,6 +23,7 @@ const result = JSON.parse(execFileSync('gh', [
 ], { encoding: 'utf8' }));
 if (result.errors) throw new Error(JSON.stringify(result.errors));
 const activity = result.data.user.contributionsCollection;
+renderCalendar(activity.contributionCalendar.weeks);
 const counts = [
   activity.totalCommitContributions, activity.totalPullRequestReviewContributions,
   activity.totalIssueContributions, activity.totalPullRequestContributions,
