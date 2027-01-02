@@ -1,4 +1,4 @@
-<img src="./banner.svg" width="100%" alt="Parth Suri — curiosity.exe — Just one more side quest." />
+<img src="./curiosity-banner.svg" width="100%" alt="Parth Suri — curiosity.exe — Just one more side quest." />
 
 ## 📊 GitHub Analytics & Insights
 
