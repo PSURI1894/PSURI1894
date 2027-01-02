@@ -30,7 +30,7 @@ if (!counts.every(n => Number.isSafeInteger(n) && n >= 0)) {
 }
 const total = counts.reduce((a, b) => a + b);
 const labels = ['Commits', 'Code reviews', 'Issues', 'Pull requests'];
-const shares = counts.map(n => total ? Math.round(100 * n / total) : 0);
+const shares = counts.map(n => total ? Number((100 * n / total).toFixed(2)) : 0);
 const peak = Math.max(...counts, 1);
 const points = [[-1, 0], [0, -1], [1, 0], [0, 1]].map(([x, y], i) => {
   const radius = 98 * counts[i] / peak;
@@ -47,8 +47,11 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 308" role=
       text { fill: #adbac7 } .value { fill: #56d364 }
     }
   </style>
-  <path d="M112 154H308M210 56V252" stroke="#2da44e" stroke-width="2"/>
-  <polygon points="${points.join(' ')}" fill="#2da44e" fill-opacity=".42" stroke="#2da44e" stroke-width="2"/>
+  <g fill="none" stroke="#8b949e" stroke-opacity=".35">
+    ${[24.5, 49, 73.5, 98].map(r => `<path d="M210 ${154-r}l${r} ${r} -${r} ${r} -${r} -${r}Z"/>`).join('\n    ')}
+  </g>
+  <path d="M112 154H308M210 56V252" stroke="#2da44e" stroke-opacity=".55" stroke-width="2"/>
+  <polygon points="${points.join(' ')}" fill="#2da44e" fill-opacity=".42" stroke="#2da44e" stroke-width="3"/>
   ${points.map(([x, y]) => `<circle cx="${x}" cy="${y}" r="4" fill="white" stroke="#2da44e" stroke-width="2"/>`).join('\n  ')}
   ${positions.map(([x, y], i) => `<text x="${x}" y="${y}"><tspan class="value">${shares[i]}%</tspan><tspan x="${x}" dy="20">${labels[i]}</tspan></text>`).join('\n  ')}
 </svg>
@@ -58,7 +61,11 @@ const repos = activity.commitContributionsByRepository
   .filter(({ repository }) => !repository.isPrivate && repository.nameWithOwner !== process.env.GITHUB_REPOSITORY)
   .sort((a, b) => b.contributions.totalCount - a.contributions.totalCount)
   .slice(0, 3)
-  .map(({ repository: { nameWithOwner: name } }) => `<a href="https://github.com/${name}">${name}</a>`);
+  .map(({ repository: { nameWithOwner: name } }) => {
+    const label = name.startsWith(`${login}/`) ? name.slice(login.length + 1) : name;
+    const short = label.length > 34 ? `${label.slice(0, 31)}&hellip;` : label;
+    return `<a href="https://github.com/${name}" title="${name}">${short}</a>`;
+  });
 const block = `<!-- activity:start -->
 <table width="100%">
   <tr>
