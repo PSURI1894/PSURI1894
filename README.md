@@ -1,4 +1,4 @@
-<img src="./banner.svg" width="100%" alt="Parth Suri — Software Developer. I build across the stack." />
+<img src="./banner.svg" width="100%" alt="Parth Suri — curiosity.exe — Just one more side quest." />
 
 ## 📊 GitHub Analytics & Insights
 
