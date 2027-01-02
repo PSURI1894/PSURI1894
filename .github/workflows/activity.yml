@@ -1,0 +1,31 @@
+name: Personal activity overview
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/activity.yml
+      - .github/activity.mjs
+  schedule:
+    - cron: '23 1 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  overview:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build public activity overview
+        run: node .github/activity.mjs
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Publish overview
+        run: |
+          git add README.md activity.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "chore: refresh personal activity overview"
+          git push origin HEAD:main

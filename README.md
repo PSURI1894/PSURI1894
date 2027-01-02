@@ -7,6 +7,10 @@
 ---
 
 ## 📊 GitHub Analytics & Insights
+
+<!-- activity:start -->
+<!-- activity:end -->
+
 <div align="center">
   <!-- This line pulls the exact animated 3D block graph your action just generated! -->
   <img src="profile-3d-contrib/profile-green-animate.svg" alt="Parth's 3D Contribution Graph" width="100%" />
