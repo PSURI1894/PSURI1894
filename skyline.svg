@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="260" viewBox="0 0 1080 260">
+  <title>NIGHT SHIFT / WEEKLY CONTRIBUTIONS</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#080f21"/><stop offset="1" stop-color="#233657"/>
+    </linearGradient>
+    <pattern id="stars" width="103" height="67" patternUnits="userSpaceOnUse">
+      <path d="M9 4h2M72 41h2M38 54h1" stroke="#a5cbff" opacity=".5"/>
+    </pattern>
+  </defs>
+  <rect width="1080" height="260" rx="16" fill="url(#sky)"/>
+  <rect width="1080" height="220" fill="url(#stars)"/>
+  <g fill="#b6cce8" font-family="monospace" font-size="16" letter-spacing="2">
+    <text x="40" y="37">NIGHT SHIFT / WEEKLY CONTRIBUTIONS</text>
+    <text x="40" y="244">ONE YEAR AGO</text><text x="1040" y="244" text-anchor="end">THIS WEEK</text>
+  </g>
+  
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      rect[fill="url(#windows)"] { animation: glow 4s ease-in-out infinite alternate }
+    }
+    @keyframes glow { to { opacity: .25 } }
+  </style>
+  <pattern id="windows" width="8" height="9" patternUnits="userSpaceOnUse">
+    <rect x="2" y="3" width="4" height="3" fill="#5eead4"/>
+  </pattern>
+  <circle cx="896" cy="105" r="49" fill="#fcd6a0"/>
+  <path d="M40 211H1040" stroke="#5eead4"/>
+  
+    <g transform="translate(41 182)">
+      <rect width="16" height="28" fill="#0a1730"/>
+      <rect width="16" height="28" fill="url(#windows)" style="animation-delay:-0s"/>
+      <path d="M0 0h16" stroke="#67e8f9" stroke-width="2"/>
+    </g>
+    <g transform="translate(60 180)">
+      <rect width="16" height="30" fill="#0a1730"/>
+      <rect width="16" height="30" fill="url(#windows)" style="animation-delay:-1s"/>
+      <path d="M0 0h16" stroke="#67e8f9" stroke-width="2"/>
+    </g>
+    <g transform="translate(79 182)">
+      <rect width="16" height="28" fill="#0a1730"/>
+      <rect width="16" height="28" fill="url(#windows)" style="animation-delay:-2s"/>
+      <path d="M0 0h16" stroke="#67e8f9" stroke-width="2"/>
+    </g>
+    <g transform="translate(98 177)">
+      <rect width="16" height="33" fill="#0a1730"/>
+      <rect width="16" height="33" fill="url(#windows)" style="animation-delay:-3s"/>
+      <path d="M0 0h16" stroke="#67e8f9" stroke-width="2"/>
+    </g>
+    <g transform="translate(117 184)">
+      <rect width="16" height="26" fill="#0a1730"/>
+      <rect width="16" height="26" fill="url(#windows)" style="animation-delay:-4s"/>
+      <path d="M0 0h16" stroke="#67e8f9" stroke-width="2"/>
+    </g>
+    <g transform="translate(211 157)">
+      <rect width="16" height="53" fill="#0a1730"/>
+      <rect width="16" height="53" fill="url(#windows)" style="animation-delay:-2s"/>
+      <path d="M0 0h16" stroke="#67e8f9" stroke-width="2"/>
+    </g>
+    <g transform="translate(230 156)">
+      <rect width="16" height="54" fill="#0a1730"/>
+      <rect width="16" height="54" fill="url(#windows)" style="animation-delay:-3s"/>
+      <path d="M0 0h16" stroke="#67e8f9" stroke-width="2"/>
+    </g>
+    <g transform="translate(249 151)">
+      <rect width="16" height="59" fill="#0a1730"/>
+      <rect width="16" height="59" fill="url(#windows)" style="animation-delay:-4s"/>
+      <path d="M0 0h16" stroke="#67e8f9" stroke-width="2"/>
+    </g>
+    <g transform="translate(268 151)">
+      <rect width="16" height="59" fill="#0a1730"/>
+      <rect width="16" height="59" fill="url(#windows)" style="animation-delay:-5s"/>
+      <path d="M0 0h16" stroke="#67e8f9" stroke-width="2"/>
+    </g>
+    <g transform="translate(287 140)">
+      <rect width="16" height="70" fill="#0a1730"/>
+      <rect width="16" height="70" fill="url(#windows)" style="animation-delay:-6s"/>
+      <path d="M0 0h16" stroke="#67e8f9" stroke-width="2"/>
+    </g>
+    <g transform="translate(306 131)">
+      <rect width="16" height="79" fill="#0a1730"/>
+      <rect width="16" height="79" fill="url(#windows)" style="animation-delay:-0s"/>
+      <path d="M0 0h16" stroke="#67e8f9" stroke-width="2"/>
+    </g>
+    <g transform="translate(324 124)">
+      <rect width="16" height="86" fill="#0a1730"/>
+      <rect width="16" height="86" fill="url(#windows)" style="animation-delay:-1s"/>
+      <path d="M0 0h16" stroke="#67e8f9" stroke-width="2"/>
+    </g>
+    <g transform="translate(343 125)">
+      <rect width="16" height="85" fill="#0a1730"/>
+      <rect width="16" height="85" fill="url(#windows)" style="animation-delay:-2s"/>
+      <path d="M0 0h16" stroke="#67e8f9" stroke-width="2"/>
+    </g>
+    <g transform="translate(362 120)">
+      <rect width="16" height="90" fill="#0a1730"/>
+      <rect width="16" height="90" fill="url(#windows)" style="animation-delay:-3s"/>
+      <path d="M0 0h16" stroke="#67e8f9" stroke-width="2"/>
+    </g>
+    <g transform="translate(381 82)">
+      <rect width="16" height="128" fill="#0a1730"/>
+      <rect width="16" height="128" fill="url(#windows)" style="animation-delay:-4s"/>
+      <path d="M0 0h16" stroke="#67e8f9" stroke-width="2"/>
+    </g>
+    <g transform="translate(400 80)">
+      <rect width="16" height="130" fill="#0a1730"/>
+      <rect width="16" height="130" fill="url(#windows)" style="animation-delay:-5s"/>
+      <path d="M0 0h16" stroke="#67e8f9" stroke-width="2"/>
+    </g>
+    <g transform="translate(419 68)">
+      <rect width="16" height="142" fill="#0a1730"/>
+      <rect width="16" height="142" fill="url(#windows)" style="animation-delay:-6s"/>
+      <path d="M0 0h16" stroke="#67e8f9" stroke-width="2"/>
+    </g>
+    <g transform="translate(438 73)">
+      <rect width="16" height="137" fill="#0a1730"/>
+      <rect width="16" height="137" fill="url(#windows)" style="animation-delay:-0s"/>
+      <path d="M0 0h16" stroke="#67e8f9" stroke-width="2"/>
+    </g>
+    <g transform="translate(457 158)">
+      <rect width="16" height="52" fill="#0a1730"/>
+      <rect width="16" height="52" fill="url(#windows)" style="animation-delay:-1s"/>
+      <path d="M0 0h16" stroke="#67e8f9" stroke-width="2"/>
+    </g>
+    <g transform="translate(475 172)">
+      <rect width="16" height="38" fill="#0a1730"/>
+      <rect width="16" height="38" fill="url(#windows)" style="animation-delay:-2s"/>
+      <path d="M0 0h16" stroke="#67e8f9" stroke-width="2"/>
+    </g>
+    <g transform="translate(494 159)">
+      <rect width="16" height="51" fill="#0a1730"/>
+      <rect width="16" height="51" fill="url(#windows)" style="animation-delay:-3s"/>
+      <path d="M0 0h16" stroke="#67e8f9" stroke-width="2"/>
+    </g>
+    <g transform="translate(513 154)">
+      <rect width="16" height="56" fill="#0a1730"/>
+      <rect width="16" height="56" fill="url(#windows)" style="animation-delay:-4s"/>
+      <path d="M0 0h16" stroke="#67e8f9" stroke-width="2"/>
+    </g>
+    <g transform="translate(532 169)">
+      <rect width="16" height="41" fill="#0a1730"/>
+      <rect width="16" height="41" fill="url(#windows)" style="animation-delay:-5s"/>
+      <path d="M0 0h16" stroke="#67e8f9" stroke-width="2"/>
+    </g>
+    <g transform="translate(551 195)">
+      <rect width="16" height="15" fill="#0a1730"/>
+      <rect width="16" height="15" fill="url(#windows)" style="animation-delay:-6s"/>
+      <path d="M0 0h16" stroke="#67e8f9" stroke-width="2"/>
+    </g>
+    <g transform="translate(928 197)">
+      <rect width="16" height="13" fill="#0a1730"/>
+      <rect width="16" height="13" fill="url(#windows)" style="animation-delay:-5s"/>
+      <path d="M0 0h16" stroke="#67e8f9" stroke-width="2"/>
+    </g>
+    <g transform="translate(1023 189)">
+      <rect width="16" height="21" fill="#0a1730"/>
+      <rect width="16" height="21" fill="url(#windows)" style="animation-delay:-3s"/>
+      <path d="M0 0h16" stroke="#67e8f9" stroke-width="2"/>
+    </g>
+</svg>
