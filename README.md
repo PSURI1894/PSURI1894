@@ -1,10 +1,4 @@
-# 🚀 Parth Suri — GitHub Portfolio
-
-<div align="center">
-  <img src="https://media.giphy.com/media/C8ttJdX3IjQtzlDetE/giphy.gif" style="width: 100%; display: block; border-radius: 8px;" width="100%" alt="Aesthetic developer banner" />
-</div>
-
----
+<img src="./banner.svg" width="100%" alt="Parth Suri — I build data pipelines." />
 
 ## 📊 GitHub Analytics & Insights
 
@@ -27,15 +21,27 @@
 </table>
 <!-- activity:end -->
 
-<div align="center">
-  <!-- This line pulls the exact animated 3D block graph your action just generated! -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg" />
   <img src="profile-3d-contrib/profile-green-animate.svg" alt="Parth's 3D Contribution Graph" width="100%" />
-</div>
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./snake-dark.svg" />
   <img src="./snake.svg" width="100%" alt="A snake weaving through Parth's GitHub contribution calendar" />
 </picture>
+
+<details>
+  <summary><strong>Night Shift</strong> · View my contribution skyline</summary>
+  <p>Each tower marks an active week. The taller the tower, the more contributions I made.</p>
+  <img src="./skyline.svg" width="100%" alt="A glowing city skyline showing weekly contributions over the past year" />
+</details>
+
+<details>
+  <summary><strong>Orbit Run</strong> · Watch a year of contributions in arcade mode</summary>
+  <p>The ship follows my weekly activity, passing a gold marker for every active week.</p>
+  <img src="./arcade.svg" width="100%" alt="A pixel spaceship flying along my contribution history from one year ago to this week" />
+</details>
 
 ---
 
