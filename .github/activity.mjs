@@ -38,7 +38,8 @@ const points = [[-1, 0], [0, -1], [1, 0], [0, 1]].map(([x, y], i) => {
 });
 const positions = [[56, 150], [210, 23], [364, 150], [210, 278]];
 const summary = labels.map((label, i) => `${label}: ${counts[i]} (${shares[i]}%)`).join(', ');
-const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 308" role="img">
+// GitHub sizes README tables to their contents, capped at the profile width.
+const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="640" viewBox="0 0 420 308" role="img">
   <title>${summary}</title>
   <style>
     text { font: 15px system-ui, sans-serif; fill: #57606a; text-anchor: middle }
