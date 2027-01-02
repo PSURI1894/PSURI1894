@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1080 280" width="1080" height="280">
-  <title>Parth Suri — I build data pipelines.</title>
+  <title>Parth Suri — Software Developer. I build across the stack.</title>
   <defs>
     <linearGradient id="night" x2="1" y2=".3">
       <stop stop-color="#070e1d"/><stop offset="1" stop-color="#132d47"/>
@@ -16,16 +16,16 @@
       <use xlink:href="#wave"/><use xlink:href="#wave" transform="translate(4 5)"/>
       <use xlink:href="#wave" transform="translate(8 10)"/><use xlink:href="#wave" transform="translate(12 15)"/>
     </g>
-    <clipPath id="reveal"><rect class="type" width="308" height="40"/></clipPath>
+    <clipPath id="reveal"><rect class="type" width="338" height="40"/></clipPath>
   </defs>
   <style>
     @media (prefers-reduced-motion: no-preference) {
-      .type { animation: type 2.2s steps(23) both }
+      .type { animation: type 2.2s steps(26) both }
       .cursor { animation: blink .9s step-end 5 }
       .trace { animation: flow 7s linear infinite }
       .mesh { animation: drift 6s ease-in-out infinite alternate }
     }
-    @keyframes type { from { width: 0 } to { width: 308px } }
+    @keyframes type { from { width: 0 } to { width: 338px } }
     @keyframes blink { 50% { opacity: 0 } }
     @keyframes flow { to { stroke-dashoffset: -900 } }
     @keyframes drift { to { transform: translate(-18px, 10px) } }
@@ -38,13 +38,13 @@
     <use xlink:href="#band" x="64" y="80" opacity=".2"/>
     <use class="trace" xlink:href="#wave" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 148"/>
   </g>
-  <text x="56" y="72" font-family="monospace" font-size="16" letter-spacing="4" fill="#5eead4">DATA / ENGINEERING</text>
+  <text x="56" y="72" font-family="monospace" font-size="16" letter-spacing="4" fill="#5eead4">SOFTWARE DEVELOPER</text>
   <text x="52" y="158" font-family="Arial, sans-serif" font-size="78" font-weight="700" letter-spacing="-3" fill="#f0f6ff">Parth Suri</text>
   <g transform="translate(57 184)" font-family="monospace" font-size="22">
     <text y="26" fill="#5eead4">&gt;</text>
     <g transform="translate(26 0)" clip-path="url(#reveal)">
-      <text y="26" textLength="292" lengthAdjust="spacingAndGlyphs" fill="#c9def7">I build data pipelines.</text>
-      <rect class="cursor" x="297" y="6" width="9" height="23" fill="#5eead4"/>
+      <text y="26" textLength="325" lengthAdjust="spacingAndGlyphs" fill="#c9def7">I build across the stack.</text>
+      <rect class="cursor" x="327" y="6" width="9" height="23" fill="#5eead4"/>
     </g>
   </g>
 </svg>

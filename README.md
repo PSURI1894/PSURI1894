@@ -1,4 +1,4 @@
-<img src="./banner.svg" width="100%" alt="Parth Suri — I build data pipelines." />
+<img src="./banner.svg" width="100%" alt="Parth Suri — Software Developer. I build across the stack." />
 
 ## 📊 GitHub Analytics & Insights
 
@@ -47,7 +47,7 @@
 
 ## 🤝 Let's Connect and Collaborate!
 
-I am always excited to discuss new projects, open-source ideas, or professional opportunities in Data Science, Machine Learning, or Software Engineering.
+I'm open to new projects, open-source collaborations, and opportunities across software development.
 
 <br />
 
