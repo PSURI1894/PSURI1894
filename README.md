@@ -32,6 +32,11 @@
   <img src="profile-3d-contrib/profile-green-animate.svg" alt="Parth's 3D Contribution Graph" width="100%" />
 </div>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./snake-dark.svg" />
+  <img src="./snake.svg" width="100%" alt="A snake weaving through Parth's GitHub contribution calendar" />
+</picture>
+
 ---
 
 ## 🤝 Let's Connect and Collaborate!
