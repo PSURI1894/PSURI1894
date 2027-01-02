@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 308" role="img">
-  <title>Commits: 4367 (100%), Code reviews: 0 (0%), Issues: 0 (0%), Pull requests: 1 (0%)</title>
+  <title>Commits: 4368 (99.98%), Code reviews: 0 (0%), Issues: 0 (0%), Pull requests: 1 (0.02%)</title>
   <style>
     text { font: 15px system-ui, sans-serif; fill: #57606a; text-anchor: middle }
     .value { font-size: 17px; font-weight: 600; fill: #116329 }
@@ -7,14 +7,20 @@
       text { fill: #adbac7 } .value { fill: #56d364 }
     }
   </style>
-  <path d="M112 154H308M210 56V252" stroke="#2da44e" stroke-width="2"/>
-  <polygon points="112,154 210,154 210,154 210,154.02244103503548" fill="#2da44e" fill-opacity=".42" stroke="#2da44e" stroke-width="2"/>
+  <g fill="none" stroke="#8b949e" stroke-opacity=".35">
+    <path d="M210 129.5l24.5 24.5 -24.5 24.5 -24.5 -24.5Z"/>
+    <path d="M210 105l49 49 -49 49 -49 -49Z"/>
+    <path d="M210 80.5l73.5 73.5 -73.5 73.5 -73.5 -73.5Z"/>
+    <path d="M210 56l98 98 -98 98 -98 -98Z"/>
+  </g>
+  <path d="M112 154H308M210 56V252" stroke="#2da44e" stroke-opacity=".55" stroke-width="2"/>
+  <polygon points="112,154 210,154 210,154 210,154.02243589743588" fill="#2da44e" fill-opacity=".42" stroke="#2da44e" stroke-width="3"/>
   <circle cx="112" cy="154" r="4" fill="white" stroke="#2da44e" stroke-width="2"/>
   <circle cx="210" cy="154" r="4" fill="white" stroke="#2da44e" stroke-width="2"/>
   <circle cx="210" cy="154" r="4" fill="white" stroke="#2da44e" stroke-width="2"/>
-  <circle cx="210" cy="154.02244103503548" r="4" fill="white" stroke="#2da44e" stroke-width="2"/>
-  <text x="56" y="150"><tspan class="value">100%</tspan><tspan x="56" dy="20">Commits</tspan></text>
+  <circle cx="210" cy="154.02243589743588" r="4" fill="white" stroke="#2da44e" stroke-width="2"/>
+  <text x="56" y="150"><tspan class="value">99.98%</tspan><tspan x="56" dy="20">Commits</tspan></text>
   <text x="210" y="23"><tspan class="value">0%</tspan><tspan x="210" dy="20">Code reviews</tspan></text>
   <text x="364" y="150"><tspan class="value">0%</tspan><tspan x="364" dy="20">Issues</tspan></text>
-  <text x="210" y="278"><tspan class="value">0%</tspan><tspan x="210" dy="20">Pull requests</tspan></text>
+  <text x="210" y="278"><tspan class="value">0.02%</tspan><tspan x="210" dy="20">Pull requests</tspan></text>
 </svg>

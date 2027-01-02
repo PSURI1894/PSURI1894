@@ -13,15 +13,15 @@
   <tr>
     <td width="50%">
       <h3>Activity overview</h3>
-      <strong>4,368</strong> public contributions over the past year
+      <strong>4,369</strong> public contributions over the past year
       <p>Most commits in</p>
-      <a href="https://github.com/PSURI1894/Lakehouse-on-Databricks-with-Unity-Catalog-and-Delta-Live-Tables">PSURI1894/Lakehouse-on-Databricks-with-Unity-Catalog-and-Delta-Live-Tables</a><br/>
-      <a href="https://github.com/PSURI1894/Real-time-E-commerce-Clickstream-Analytics-Pipeline">PSURI1894/Real-time-E-commerce-Clickstream-Analytics-Pipeline</a><br/>
-      <a href="https://github.com/PSURI1894/Change-Data-Capture-CDC-Pipeline-OLTP-to-Lakehouse">PSURI1894/Change-Data-Capture-CDC-Pipeline-OLTP-to-Lakehouse</a>
+      <a href="https://github.com/PSURI1894/Lakehouse-on-Databricks-with-Unity-Catalog-and-Delta-Live-Tables" title="PSURI1894/Lakehouse-on-Databricks-with-Unity-Catalog-and-Delta-Live-Tables">Lakehouse-on-Databricks-with-Un&hellip;</a><br/>
+      <a href="https://github.com/PSURI1894/Real-time-E-commerce-Clickstream-Analytics-Pipeline" title="PSURI1894/Real-time-E-commerce-Clickstream-Analytics-Pipeline">Real-time-E-commerce-Clickstrea&hellip;</a><br/>
+      <a href="https://github.com/PSURI1894/Change-Data-Capture-CDC-Pipeline-OLTP-to-Lakehouse" title="PSURI1894/Change-Data-Capture-CDC-Pipeline-OLTP-to-Lakehouse">Change-Data-Capture-CDC-Pipelin&hellip;</a>
       <p><a href="https://github.com/PSURI1894?tab=repositories">All repositories &rarr;</a></p>
     </td>
     <td width="50%">
-      <img src="./activity.svg" width="100%" alt="Commits: 4367 (100%), Code reviews: 0 (0%), Issues: 0 (0%), Pull requests: 1 (0%)" />
+      <img src="./activity.svg" width="100%" alt="Commits: 4368 (99.98%), Code reviews: 0 (0%), Issues: 0 (0%), Pull requests: 1 (0.02%)" />
     </td>
   </tr>
 </table>
